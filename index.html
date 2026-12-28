@@ -28,10 +28,10 @@
       --paper-env-flap: #efe5d0;
 
       /* ขนาดซองและการ์ดแบบ Responsive พอดีทั้งมือถือและเดสก์ท็อป */
-      --env-w: min(80vw, 420px);
-      --env-h: min(52vw, 277px);
-      --card-w: min(75vw, 400px);
-      --card-h: min(34vh, 272px);
+      --env-w: min(86vw, 340px);
+      --env-h: min(56vw, 224px);
+      --card-w: min(80vw, 312px);
+      --card-h: min(36vh, 212px);
     }
 
     * {
@@ -575,7 +575,7 @@
     }
 
     /* ปรับขนาดเล็กน้อยสำหรับหน้าจอมือถือแนวตั้งที่เตี้ย */
-    @media (max-height: 640px) {
+    @media (max-height: 600px) {
       :root {
         --card-h: 34vh;
       }
@@ -726,7 +726,7 @@
         <line x1="23" y1="9" x2="17" y2="15"></line>
         <line x1="17" y1="9" x2="23" y2="15"></line>
       </svg>
-      <span id="soundLabel">ปิดเสียง</span>
+      <span id="soundLabel"></span>
     </button>
 
     <button id="replayBtn" class="ctrl-btn" type="button" aria-label="เล่นอีกครั้ง">
@@ -734,7 +734,7 @@
         <polyline points="1 4 1 10 7 10"></polyline>
         <path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"></path>
       </svg>
-      <span>เล่นอีกครั้ง</span>
+      <span></span>
     </button>
   </div>
 
@@ -967,11 +967,11 @@
         if (isMuted) {
           iconSoundOn.style.display = "none";
           iconSoundOff.style.display = "block";
-          soundLabel.textContent = "เปิดเสียง";
+          soundLabel.textContent = "";
         } else {
           iconSoundOn.style.display = "block";
           iconSoundOff.style.display = "none";
-          soundLabel.textContent = "ปิดเสียง";
+          soundLabel.textContent = "";
         }
       }
 
